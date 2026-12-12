@@ -17,10 +17,10 @@ scripts/graphql/tmp
 tests/results
 tests/graphql/*.ts
 
-.env
 .env.e2e
 .env.swan
 
 localazy.keys.*.json
 
 locale.config.js
+config.bat
